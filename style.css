@@ -1,0 +1,39 @@
+.Calculator{
+    width: 30vw;
+    height: 70vh;
+    border:1px solid gray;
+    border-radius: 20px;
+    margin: auto;
+    position: relative;
+    top: 100px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+}
+.form-grp{
+    display: flex;
+    justify-content: space-between;
+    gap:5px;
+}
+button{
+    width: 25%;
+    border: none;
+    font-size: 20px;
+
+}
+button:hover{
+    background-color: gray;
+}
+input{
+    border: 1px solid gray;
+    text-align: end;
+    outline: ;
+    font-size: 25px;
+    border-radius: 5px;
+    padding-right: 10px;
+
+}
+.evaluate{
+    color:aliceblue;
+    background-color: blue;
+}
